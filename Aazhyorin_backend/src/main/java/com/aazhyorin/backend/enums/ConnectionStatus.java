@@ -1,0 +1,14 @@
+package com.aazhyorin.backend.enums;
+
+public enum ConnectionStatus {
+    SUBMITTED,
+    UNDER_REVIEW,
+    DOCUMENTS_VERIFICATION,
+    PAYMENT_PENDING,
+    PAYMENT_COMPLETED,
+    APPROVAL_PENDING,
+    APPROVED,
+    INSTALLATION_SCHEDULED,
+    CONNECTION_COMPLETED,
+    REJECTED
+}

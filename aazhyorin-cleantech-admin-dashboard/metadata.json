@@ -1,0 +1,6 @@
+{
+  "name": "Aazhyorin Cleantech Admin Dashboard",
+  "description": "Enterprise-grade admin dashboard for waste management, smart recycling, pickup logistics, and customer lifecycle management.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,41 @@
+name: plastic_waste_pickup_agent
+description: A polished Flutter UI prototype for plastic-waste pickup agents.
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.8.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.2.1
+  image_picker: ^1.2.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_launcher_icons: ^0.14.4
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: assets/images/app_icon.png
+  remove_alpha_ios: true
+  web:
+    generate: true
+    image_path: assets/images/app_icon.png
+    background_color: "#FFFFFF"
+    theme_color: "#0B7A3B"
+  windows:
+    generate: true
+    image_path: assets/images/app_icon.png
+    icon_size: 48
+  macos:
+    generate: true
+    image_path: assets/images/app_icon.png

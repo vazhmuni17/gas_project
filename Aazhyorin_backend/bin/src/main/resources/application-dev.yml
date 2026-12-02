@@ -1,0 +1,7 @@
+spring:
+  config:
+    activate:
+      on-profile: dev
+
+# Fallback H2 datasource properties if Postgres is offline during initial startup test
+# Set USE_H2=true to run fully in-memory without PostgreSQL

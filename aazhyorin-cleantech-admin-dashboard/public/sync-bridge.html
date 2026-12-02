@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Aazhyorin Sync Bridge</title>
+</head>
+<body>
+  <script>
+    function sendPromotions() {
+      try {
+        var data = localStorage.getItem('aaz_promotions_fallback');
+        if (data) {
+          window.parent.postMessage({ type: 'AAZ_PROMOTIONS_SYNC', payload: JSON.parse(data) }, '*');
+        }
+      } catch (e) {}
+    }
+    window.addEventListener('message', function(event) {
+      if (event.data && event.data.type === 'AAZ_PROMOTIONS_REQUEST') {
+        sendPromotions();
+      }
+    });
+    sendPromotions();
+    setInterval(sendPromotions, 2000);
+  </script>
+</body>
+</html>

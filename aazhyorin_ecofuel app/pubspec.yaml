@@ -1,0 +1,39 @@
+name: aazhyorin_ecofuel
+description: "Aazhyorin EcoFuel - Eco-friendly fuel delivery and plastic waste management."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.12.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  dio: ^5.11.0
+  shared_preferences: ^2.5.5
+  cached_network_image: ^3.4.1
+  intl: ^0.20.3
+  flutter_svg: ^2.3.0
+  provider: ^6.1.2
+  smooth_page_indicator: ^1.2.0+3
+  google_fonts: ^6.2.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/logo/
+    - assets/images/banners/
+    - assets/images/cylinders/
+    - assets/images/onboarding/
+    - assets/images/plastic/
+    - assets/images/illustrations/
+    - assets/icons/
